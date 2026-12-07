@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gunes": {
+      "command": "node",
+      "args": ["--use-system-ca", "server/dist/mcp.js"]
+    }
+  }
+}

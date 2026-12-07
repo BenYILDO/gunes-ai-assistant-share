@@ -1,0 +1,18 @@
+node_modules/
+server/dist/
+web/dist/
+data/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Tanıtım videosu seslendirme çıktısı
+seslendirme/
+
+# Whisper deneyleri: musteri toplanti kaydi/transkriptleri repoya girmez
+scripts/whisper/sonuc/
+scripts/whisper/__pycache__/
+toplant*_test/
